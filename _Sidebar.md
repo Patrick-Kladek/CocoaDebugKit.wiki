@@ -1,4 +1,0 @@
-* pkDebugSettings
-* pkPropertyEnumerator
-* pkDebugView
-* pkDebugDescription
