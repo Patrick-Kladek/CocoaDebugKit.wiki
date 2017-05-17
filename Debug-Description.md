@@ -18,7 +18,7 @@ Person *person = [[Person alloc] init];
 
 
 // Create description
-pkDebugDescription *desc = [[pkDebugDescription alloc] init];
+CocoaDebugDescription *desc = [[CocoaDebugDescription alloc] init];
 NSString *str = [desc descriptionForObject:person];
 NSLog(@"%@", str);
 ```
