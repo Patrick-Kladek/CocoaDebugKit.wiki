@@ -40,7 +40,9 @@ With this methods you can create debugView with a single line of code.
 
 `+ (pkDebugView *)debugViewWithAllPropertiesOfObject:(NSObject *)obj includeSuperclasses:(BOOL)include;` Will create a DebugView with all properties of the given object. The includeSuperclasses option will also add all properties from Superclasses. If you only want the properties from your current class set this option to false;
 
-`+ (pkDebugView *)debugViewWithProperties:(NSString *)properties ofObject:(NSObject *)obj;` Will create a debugView with only the allowed properties. Therefore the properties string must be in following format `foo, bar` and so on (were foo & bar are the properties seperated with a ","). Please be careful and make no typing erros in this string because otherwise the generated output may not be valid.
+`+ (CocoaDebugView *)debugViewWithProperties:(NSArray *)properties ofObject:(NSObject *)obj;` Will create a debugView with only the allowed properties. Please be careful and make no typing erros in this array of strings because otherwise the generated output may not be valid.
+
+`+ (CocoaDebugView *)debugViewWithExcludingProperties:(NSArray *)properties ofObject:(NSObject *)obj;` Will create a DebugView with all properties of the given object except the properties mentioned. This could be useful to limit the generated data.
 
 
 ## Instance Methods
@@ -60,26 +62,30 @@ When you create the DebugView on your own use this method to add a title
 You can either add some properties by specifing the properties in an NSString or simply add all
 
 ```objective-c
-- (void)addProperties:(NSString *)string fromObject:(NSObject *)obj;
-
 - (void)addAllPropertiesFromObject:(NSObject *)obj includeSuperclasses:(BOOL)include;
+
+- (void)addProperties:(NSArray *)array fromObject:(NSObject *)obj;
 ```
 
 
 
-Alternativly you can create you debugView on your own.
+Alternativly you can create you debugView on your own by using this methods.
 
 ```obective-c
 - (void)addLineWithDescription:(NSString *)desc string:(NSString *)value;
+- (void)addLineWithDescription:(NSString *)desc image:(NSImage *)image;
+- (void)addLineWithDescription:(NSString *)desc date:(NSDate *)date;
+- (void)addLineWithDescription:(NSString *)desc view:(NSView *)view;
+- (void)addLineWithDescription:(NSString *)desc color:(NSColor *)color;
+- (void)addLineWithDescription:(NSString *)desc error:(NSError *)error;
+- (void)addLineWithDescription:(NSString *)desc data:(NSData *)data;
+
 - (void)addLineWithDescription:(NSString *)desc integer:(NSInteger)integer;
 - (void)addLineWithDescription:(NSString *)desc unsignedInteger:(NSUInteger)uinteger;
 - (void)addLineWithDescription:(NSString *)desc longnumber:(long long)number;
 - (void)addLineWithDescription:(NSString *)desc unsignedLongnumber:(unsigned long long)number;
 - (void)addLineWithDescription:(NSString *)desc floating:(double)floating;
 - (void)addLineWithDescription:(NSString *)desc boolean:(BOOL)boolean;
-- (void)addLineWithDescription:(NSString *)desc image:(NSImage *)image;
-- (void)addLineWithDescription:(NSString *)desc date:(NSDate *)date;
-- (void)addLineWithDescription:(NSString *)desc view:(NSView *)view;
 ```
 
 # Save Debug Views
