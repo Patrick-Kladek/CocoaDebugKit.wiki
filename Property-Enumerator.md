@@ -8,7 +8,7 @@ Use the following method to enumerate all properties of a given Object.
 - (void)enumerateProperties:(Class)objectClass allowed:(NSString *)allowed block:(void (^)(NSString *type, NSString *name))callbackBlock;
 ```
 
-###Example:
+### Example:
 This Example enumerates all properties of a "Person" object
 
 ```objective-c
@@ -32,7 +32,7 @@ Use the following method if you need the type of a property when you only have i
 
 ```objective-c
 NSString *type = [propertyEnumerator propertyTypeFromName:@"name" object:person];
-// return for example "NSString" as type.
+// return "NSString" as type (Person class).
 ```
 
 
