@@ -1,4 +1,4 @@
-#Automated Versioning
+# Automated Versioning
 
 First goto `Edit Scheme` -> `Build` -> `Pre-Actions` and add a `New Run Script Action`. And then paste this script:
 
