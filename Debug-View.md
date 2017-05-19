@@ -71,7 +71,7 @@ You can either add some properties by specifing the properties in an NSString or
 
 Alternativly you can create you debugView on your own by using this methods.
 
-```obective-c
+```objective-c
 - (void)addLineWithDescription:(NSString *)desc string:(NSString *)value;
 - (void)addLineWithDescription:(NSString *)desc image:(NSImage *)image;
 - (void)addLineWithDescription:(NSString *)desc date:(NSDate *)date;
