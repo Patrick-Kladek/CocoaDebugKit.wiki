@@ -165,7 +165,7 @@ To enable this feature this property must be set to TRUE.
 ```
 
 ### Property Name Contains
-![Color Text](https://img.shields.io/badge/Default-Empty%20Array-grey.svg) ![Key](https://img.shields.io/badge/Key-debugView.image.propertyNameContains-blue.svg)
+![Color Text](https://img.shields.io/badge/Default-"image",%20"icon"-grey.svg) ![Key](https://img.shields.io/badge/Key-debugView.image.propertyNameContains-blue.svg)
 
 Furthermore this array must contain at least one entry otherwise the conversation won´t work.
 
