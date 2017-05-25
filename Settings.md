@@ -299,7 +299,7 @@ This property decides if the saved file is a pdf or a png file.
 
 
 
-##Supported Keys
+## Supported Keys
 Here is a list of all supported keys.
 
 ```
