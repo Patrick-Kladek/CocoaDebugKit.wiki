@@ -186,8 +186,7 @@ This property limits the size of an image. Use a resonable value or you are wast
 
 
 ### Max Data Lenght
-*Only for DebugDescription.*
-![Color Text](https://img.shields.io/badge/Default-50-grey.svg) ![Key](https://img.shields.io/badge/Key-debugDescription.NSData.cutLenght-blue.svg)
+![Color Text](https://img.shields.io/badge/Default-50-grey.svg) ![Key](https://img.shields.io/badge/Key-debugDescription.NSData.cutLenght-blue.svg) *Only for DebugDescription.*
 
 You can cut a data objects lenght so it won´t produce a lot useless information. Just set the `maxDataLenght` property to a reasonable value.
 
