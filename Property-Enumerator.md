@@ -36,4 +36,4 @@ NSString *type = [propertyEnumerator propertyTypeFromName:@"name" object:person]
 ```
 
 
-It return either its Type/Class or nil.
+It return either its Type/Class as NSString or nil.
